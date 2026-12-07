@@ -1,6 +1,6 @@
 ![I am naim-24](https://github.com/naim-24/naim-24/blob/main/code.png)
 
-<h1 align="center">Hi 👋, I'm DEVELOPER NAIM(Tutul)</h1>
+<h1 align="center">Hi 👋, I'm DEVELOPER NAIM</h1>
 <h3 align="center">Programmer | Full-Stack Web Development | Backend Security Expert | Content Creator</h3>
 <h4 align="center"></h4>
 
